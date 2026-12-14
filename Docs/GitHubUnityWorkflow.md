@@ -35,7 +35,7 @@ Subir:
 - `Packages/`
 - `Docs/`
 - `README.md`
-- `Juego.txt`
+- `Docs/DisenoDelJuego.txt`
 - `.gitignore`
 - `.gitattributes`
 

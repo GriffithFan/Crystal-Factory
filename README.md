@@ -24,7 +24,7 @@ Crear un MVP monetizable de forma sostenible:
 
 ## Documentos importantes
 
-- `Juego.txt`: documento de diseno completo.
+- `Docs/DisenoDelJuego.txt`: documento de diseno completo.
 - `Docs/UnitySetup.md`: pasos para montar la escena en Unity.
 - `Docs/SustainableMonetization.md`: reglas de monetizacion sostenible.
 - `Docs/GitHubUnityWorkflow.md`: flujo recomendado Unity + VS Code Agent + GitHub.
